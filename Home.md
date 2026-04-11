@@ -7,7 +7,7 @@ A documentation work in progrees but an almost finished project developed during
 * GPS positioning
 * GPS speed 
 * GPS lap timming
-* Magnetic transponder lap timming with a magnent finish line
+* Magnetic transponder lap timming using magnets finish line
 * Monitoring with Android app only
 
 An all for free YES, FOR FREE, but still not open source. I'm not sure if it will be.
