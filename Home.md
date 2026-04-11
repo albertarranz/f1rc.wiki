@@ -11,7 +11,7 @@ A documentation work in progrees but an almost finished project developed during
 * Magnetic transponder lap timming using magnets at finish line
 * Monitoring with Android app only
 * BLE initial sync
-* Wifi 2.4GHz for data monitoring
+* Wifi 2.4GHz quite long range for data monitoring
 * UDP for transmision and receiving
 
 An all for free YES, FOR FREE, but still not open source. I'm not sure if it will be.
