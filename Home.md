@@ -1,6 +1,16 @@
 # F1RC project
 
-A documentation work in progrees but an almost finished project developed foir 3 years. All for free but still not open source.
+A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for firs few interesting features like:
+
+* Engine temperature control
+* 7.4 battery voltage control by cell
+* GPS positioning
+* GPS speed 
+* GPS lap timming
+* Magnetic transponder lap timming with a magnent finish line
+* Monitoring with Android app only
+
+An all for free YES, FOR FREE, but still not open source. I'm not sure if it will be.
 
 ![PXL_20260210_174341534](https://github.com/user-attachments/assets/ce3a50f1-de7e-4bf3-b1fa-72cae4a3f41d)
 
