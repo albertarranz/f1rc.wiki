@@ -8,7 +8,7 @@ A documentation work in progrees but an almost finished project developed during
 * GPS positioning
 * GPS speed 
 * GPS lap timming
-* Magnetic transponder lap timming using magnets finish line
+* Magnetic transponder lap timming using magnets at finish line
 * Monitoring with Android app only
 * BLE initial sync
 * Wifi 2.4GHz for monitorinf
