@@ -2,7 +2,7 @@
 
 A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for first few interesting features like:
 
-* F1 brake lights behavior and thershold control
+* F1 brake lights behavior and threshold control
 * Engine temperature control
 * 7.4v lipo battery voltage control by cell
 * GPS positioning
