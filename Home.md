@@ -1,6 +1,6 @@
 # F1RC project
 
-A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for firs few interesting features like:
+A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for first few interesting features like:
 
 * Engine temperature control
 * 7.4 battery voltage control by cell
