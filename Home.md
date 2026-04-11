@@ -2,6 +2,7 @@
 
 A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for first few interesting features like:
 
+* F1 brake lights behavior and thershold control
 * Engine temperature control
 * 7.4v lipo battery voltage control by cell
 * GPS positioning
@@ -9,6 +10,8 @@ A documentation work in progrees but an almost finished project developed during
 * GPS lap timming
 * Magnetic transponder lap timming using magnets finish line
 * Monitoring with Android app only
+* BLE initial sync
+* Wifi 2.4GHz for monitorinf
 
 An all for free YES, FOR FREE, but still not open source. I'm not sure if it will be.
 
