@@ -3,7 +3,7 @@
 A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for first few interesting features like:
 
 * Engine temperature control
-* 7.4 battery voltage control by cell
+* 7.4v lipo battery voltage control by cell
 * GPS positioning
 * GPS speed 
 * GPS lap timming
