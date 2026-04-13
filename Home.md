@@ -14,7 +14,7 @@ A documentation work in progrees but an almost finished project developed during
 * Wifi 2.4GHz quite long range for data monitoring
 * UDP for transmision and receiving
 
-An all for free YES, FOR FREE, but still not open source. I'm not sure if it will be.
+An all for free, YES, FOR FREE!! but still not open source. I'm not sure if it will be.
 
 ![PXL_20260210_174341534](https://github.com/user-attachments/assets/ce3a50f1-de7e-4bf3-b1fa-72cae4a3f41d)
 
