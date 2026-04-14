@@ -7,7 +7,7 @@ A documentation work in progrees but an almost finished project developed during
 * 7.4v lipo battery voltage control by cell
 * GPS positioning
 * GPS speed 
-* GPS lap timming
+* GPS lap timing
 * Magnetic transponder lap timming using magnets at finish line
 * Monitoring with Android app only
 * BLE initial sync
