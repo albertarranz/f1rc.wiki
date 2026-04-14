@@ -1,6 +1,6 @@
 # F1RC project
 
-A documentation work in progrees but an almost finished project developed during 3 years, and probably another 3 years more. But now mature for first few interesting features like:
+A documentation work in progrees but an almost finished project developed during 3 years, and probably for another 3 years more. But now mature for first few interesting features like:
 
 * F1 brake lights behavior and threshold control
 * Engine temperature control
