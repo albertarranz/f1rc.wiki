@@ -9,10 +9,13 @@ A documentation work in progrees but an almost finished project developed during
 * GPS speed 
 * GPS lap timing
 * Magnetic transponder lap timming using magnets at finish line
-* Monitoring with Android app only
+* Monitoring App with Android app only
+  * Minimum Api 26 (Android 6)
+  * Api 37 (Android 16)
+  * Tested with phisical device in Android 6, 8, 11, 15
 * BLE initial sync
-* Wifi 2.4GHz quite long range for data monitoring
-* UDP for transmision and receiving
+* WIFI 2.4GHz quite long range for data monitoring
+* UDP for transmit and rece data
 
 An all for free, YES, FOR FREE!! but still not open source. I'm not sure if it will be.
 
