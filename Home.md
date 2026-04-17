@@ -14,8 +14,8 @@ A documentation work in progrees but an almost finished project developed during
   * Target Api 36 (Android 16)
   * Tested with phisical device in Android 6, 8, 11, 15 and 16
 * BLE initial sync
-* WIFI 2.4GHz quite long range for data monitoring
-* UDP for transmit and rece data
+* WIFI 2.4GHz quite long range for data monitoring and control
+* UDP for transmit and received data
 
 An all for free, YES, FOR FREE!! but still not open source. I'm not sure if it will be.
 
