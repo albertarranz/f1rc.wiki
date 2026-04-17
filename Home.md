@@ -9,9 +9,9 @@ A documentation work in progrees but an almost finished project developed during
 * GPS speed 
 * GPS lap timing
 * Magnetic transponder lap timming using magnets at finish line
-* Monitoring App with Android app only
+* Monitoring & Conbtrol App with Android app only (zero intention for IPhone)
   * Minimum Api 23 (Android 6)
-  * Api 37 (Android 16)
+  * Target Api 36 (Android 16)
   * Tested with phisical device in Android 6, 8, 11, 15 and 16
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring
