@@ -15,7 +15,7 @@ A documentation work in progrees but an almost finished project developed during
   * Tested with phisical devices in Android 6, 8, 11, 15 and 16 (a bit of troubles with WIFI connection in Android 11)
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring and control
-* UDP for transmit and received data
+* UDP for transmit and receive data
 
 An all for free, YES, FOR FREE!! but still not open source. I'm not sure if it will be.
 
