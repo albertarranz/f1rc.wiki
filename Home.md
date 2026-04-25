@@ -16,6 +16,7 @@ A documentation work in progrees but an almost finished project developed during
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring and control
 * UDP for transmit and receive data
+* Powered from receiver
 
 An all for free, YES, FOR FREE!! but still not open source. I'm not sure if it will be.
 
