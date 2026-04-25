@@ -9,7 +9,7 @@ A documentation work in progrees but an almost finished project developed during
 * GPS speed 
 * GPS lap timing
 * Magnetic transponder lap timming using magnets at finish line
-* Monitoring & Conbtrol App with Android app only (zero intention for IPhone)
+* Monitoring & Control App with Android app only (zero intention for IPhone)
   * Minimum Api 23 (Android 6)
   * Target Api 36 (Android 16)
   * Tested with phisical device in Android 6, 8, 11, 15 and 16
