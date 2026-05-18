@@ -16,7 +16,7 @@ A documentation work in progrees but an almost finished project developed during
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring and control
 * UDP for transmit and receive data
-* Powered from receiver
+* Module powered from receiver
 
 And all for free, YES, FOR FREE!! but not open source. I'll publish few key software parts soon. Like BLE an WIFI connection in Android and ESP32, PWM handling, battery handling and so.
 
