@@ -1,6 +1,6 @@
 # F1RC project
 
-A documentation work in progrees but an almost finished project developed during 3 years, and probably for another 3 years more. But now mature for first few interesting features like:
+A documentation work in progrees but an almost finished project, developed during 3 years, and probably for another 3 years more. But now mature for first few interesting features like:
 
 * F1 brake lights behavior and threshold control
 * Engine temperature control
@@ -8,11 +8,11 @@ A documentation work in progrees but an almost finished project developed during
 * GPS positioning
 * GPS speed 
 * GPS lap timing
-* Magnetic transponder lap timming using magnets at finish line
+* Magnetic transponder lap timing using magnets at finish line
 * Monitoring & Control App with Android app only (zero intention for IPhone App version, sorry)
   * Minimum Api 23 (Android 6)
   * Target Api 36 (Android 16)
-  * Tested with phisical devices in Android 6, 8, 11, 15 and 16
+  * Tested with real devices in Android 6, 8, 11, 15 and 16
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring and control
 * UDP for transmit and receive data
