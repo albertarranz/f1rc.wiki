@@ -12,7 +12,7 @@ A documentation work in progrees but an almost finished project developed during
 * Monitoring & Control App with Android app only (zero intention for IPhone App version, sorry)
   * Minimum Api 23 (Android 6)
   * Target Api 36 (Android 16)
-  * Tested with phisical devices in Android 6, 8, 11, 15 and 16 (a bit of troubles with WIFI connection in Android 11)
+  * Tested with phisical devices in Android 6, 8, 11, 15 and 16
 * BLE initial sync
 * WIFI 2.4GHz quite long range for data monitoring and control
 * UDP for transmit and receive data
